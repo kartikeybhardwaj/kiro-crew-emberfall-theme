@@ -1,0 +1,24 @@
+{
+  "slug": "emberfall",
+  "name": "Emberfall",
+  "emoji": "☄️",
+  "level": 1,
+  "formatVersion": 1,
+  "codeTheme": {
+    "dark": "kanagawa-dragon"
+  },
+  "fonts": [
+    {
+      "family": "DejaVu Sans Mono",
+      "file": "dejavu-sans-mono-400.woff2",
+      "weight": 400,
+      "role": "mono"
+    },
+    {
+      "family": "DejaVu Sans Mono",
+      "file": "dejavu-sans-mono-700.woff2",
+      "weight": 700,
+      "role": "mono"
+    }
+  ]
+}

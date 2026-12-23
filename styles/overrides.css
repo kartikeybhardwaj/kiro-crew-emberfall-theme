@@ -1,0 +1,8 @@
+body {
+  --diffs-dark-addition-color: #37894e;
+  --diffs-dark-deletion-color: #c9544f;
+  --diffs-dark-modified-color: #4e7dac;
+  --diffs-light-addition-color: #44955a;
+  --diffs-light-deletion-color: #d6605b;
+  --diffs-light-modified-color: #5988b9;
+}
